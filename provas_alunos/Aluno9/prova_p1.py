@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Arthur Arruda Chacon"       # preencha com seu nome completo
+MATRICULA = "2026211510477"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,16 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O laço for é usado quando você sabe de antemão quantas vezes vai repetir ou quando quer percorrer uma sequência 
+(lista, string, range), sendo mais indicado para percorrer coleções ou repetir um número conhecido de vezes, 
+por exemplo: for i in range(5): print(i). Já o laço while repete enquanto uma condição for verdadeira, 
+sem saber necessariamente quantas iterações serão necessárias, sendo mais indicado quando a repetição depende 
+de algo que muda durante a execução.
+
+senha = ""
+while senha != "1234":
+    senha = input("Digite a senha: ")
+print("Acesso liberado.")
 """
 
 
@@ -51,6 +60,22 @@ Escreva sua resposta aqui, substituindo este texto.
 def contar_palavras(texto):
     # Escreva sua solução aqui, substituindo a linha abaixo.
     pass
+def contar_palavras(texto):
+    if not texto:
+        return {}
+
+    texto = texto.lower()
+
+    for pontuacao in ".,;!?":
+        texto = texto.replace(pontuacao, " ")
+
+    palavras = texto.split()
+
+    contagem = {}
+    for palavra in palavras:
+        contagem[palavra] = contagem.get(palavra, 0) + 1
+
+    return contagem
 
 
 # ---------------------------------------------------------------------------
