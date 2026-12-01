@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Eliana de Sousa Bandeira"       # preencha com seu nome completo
+MATRICULA = "2026211510498"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,29 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O laço `for` é usado para percorrer uma sequência (lista, string, range etc.).
+Ele repete o bloco uma vez para cada item e termina sozinho quando os itens
+acabam. Por isso é mais indicado quando sabemos quantas vezes vamos repetir
+ou quando queremos passar por todos os elementos de uma coleção.
+
+O laço `while` repete o bloco enquanto uma condição for verdadeira. Quem
+controla o fim do laço é o próprio programa, que precisa alterar a condição
+em algum momento (senão o laço fica infinito). É mais indicado quando não
+sabemos de antemão quantas repetições serão necessárias, por exemplo, pedir
+uma entrada até o usuário digitar um valor válido.
+
+Exemplo com for (somar as notas de uma lista):
+    notas = [7, 8, 10]
+    soma = 0
+    for nota in notas:
+        soma += nota
+    print(soma)  # 25
+
+Exemplo com while (pedir a senha até acertar):
+    senha = ""
+    while senha != "1234":
+        senha = input("Digite a senha: ")
+    print("Acesso liberado!")
 """
 
 
@@ -49,8 +71,23 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    # 1) Deixa tudo minúsculo para "Sol" e "sol" contarem como a mesma palavra
+    texto = texto.lower()
+
+    # 2) Remove os sinais de pontuação
+    for sinal in ".,;!?":
+        texto = texto.replace(sinal, "")
+
+    # 3) split() sem argumento separa por qualquer quantidade de espaços
+    #    e devolve lista vazia se o texto for vazio
+    palavras = texto.split()
+
+    # 4) Conta quantas vezes cada palavra aparece
+    contagem = {}
+    for palavra in palavras:
+        contagem[palavra] = contagem.get(palavra, 0) + 1
+
+    return contagem
 
 
 # ---------------------------------------------------------------------------
