@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Mateus José dos santos gomes de castro"       # preencha com seu nome completo
+MATRICULA = "2026211510488"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,23 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+Uma lista é uma coleção ordenada de elementos, acessados pela posição
+ do índice que começa em 0. Serve quando a ordem importa ou quando tenho
+ uma sequência de itens parecidos.
+ Um dicionario é uma coleção de pares chave:valor. Em vez de acessar pela
+ posição, acesso o valor pela chave, serve quando quero associar nomes (ou
+ rótulos) a informações.
+ Lista: guardar as notas de um aluno em uma disciplina, como [7.5, 8.0, 9.0].
+ Dicionário: guardar os dados de um aluno (nome, matrícula, curso), onde
+cada informação tem um rótulo.
+
+Lista: criando e acessando um elemento
+notas = [7.5, 8.0, 9.0]
+print(notas[0])          # acessa pelo índice -> 7.5
+
+Dicionário: criando e acessando um elemento
+aluno = {"nome": "Maria", "matricula": "12345", "curso": "Sistemas"}
+print(aluno["nome"])     # acessa pela chave -> Maria
 """
 
 
@@ -53,7 +69,20 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def alunos_aprovados(alunos, media_minima=6.0):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
+    aprovados = []
+
+    for aluno in alunos:
+        notas = aluno["notas"]
+
+        if len(notas) == 0:
+            continue
+
+        media = sum(notas) / len(notas)
+
+        if media >= media_minima:
+            aprovados.append(aluno["nome"])
+
+    return sorted(aprovados)
     pass
 
 
