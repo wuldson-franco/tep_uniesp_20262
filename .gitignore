@@ -1,0 +1,11 @@
+# Provas base (versões originais, só do professor)
+/prova_p1.html
+/prova_p1_v2.html
+/prova_p1.py
+/prova_p1_v2.py
+
+# Script de distribuição
+/distribuir_provas.py
+
+# Mapa de quem recebeu qual versão (descomente se ele ficar dentro do repositório)
+/distribuicao.csv
