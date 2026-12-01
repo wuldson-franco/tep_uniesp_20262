@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Breno Rodrigues Lopes Tolentino"       # preencha com seu nome completo
+MATRICULA = "2024111510201"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,19 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O for percorre uma sequência ou outro conjunto de valores. É indicado quando
+queremos executar um bloco para cada item, por exemplo:
+
+for numero in range(3):
+    print(numero)
+
+O while repete um bloco enquanto uma condição for verdadeira. É indicado
+quando não sabemos antecipadamente quantas repetições serão necessárias:
+
+numero = 0
+while numero < 3:
+    print(numero)
+    numero += 1
 """
 
 
@@ -49,8 +61,14 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    texto = texto.lower()
+    for sinal in ".,;!?":
+        texto = texto.replace(sinal, "")
+
+    contagem = {}
+    for palavra in texto.split():
+        contagem[palavra] = contagem.get(palavra, 0) + 1
+    return contagem
 
 
 # ---------------------------------------------------------------------------
