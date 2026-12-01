@@ -28,8 +28,8 @@
     </ul>
     <p>
       Nome completo: <!-- PREENCHA O NOME ABAIXO, SUBSTITUINDO OS TRAÇOS -->
-      <strong>__________________________</strong><br>
-      Matrícula: <strong>__________________________</strong>
+      <strong>José Carlos Dos Santos Marques</strong><br>
+      Matrícula: <strong>2026211510483</strong>
     </p>
   </div>
 
@@ -43,7 +43,34 @@
 
   <!-- INÍCIO DA RESPOSTA 1 -->
   <div class="resposta">
-    <p>Escreva sua resposta aqui, substituindo este texto.</p>
+    <p>
+      Um <strong>Pull Request (PR)</strong> é um pedido, feito no GitHub, para que as alterações de uma branch
+      sejam revisadas e incorporadas (mescladas) em outra branch, normalmente a <code>main</code>.
+      Ele mostra as diferenças entre as branches, permite comentários linha a linha e a execução de verificações
+      automáticas antes do merge.
+    </p>
+    <p>
+      Quando a <code>main</code> é protegida, ninguém pode enviar commits direto para ela com <code>git push</code>.
+      O PR é então o caminho obrigatório: ele garante revisão de código por outra pessoa da equipe, evita que
+      um erro quebre a versão principal, mantém um histórico do que foi alterado e por quê, e facilita
+      resolver conflitos antes da integração.
+    </p>
+    <p>Sequência que eu seguiria:</p>
+    <ol>
+      <li>Atualizar minha cópia local: <code>git checkout main</code> e <code>git pull origin main</code>.</li>
+      <li>Criar uma branch para a tarefa: <code>git checkout -b minha-alteracao</code>.</li>
+      <li>Fazer as alterações nos arquivos e conferir com <code>git status</code> e <code>git diff</code>.</li>
+      <li>Adicionar ao stage: <code>git add .</code> (ou os arquivos específicos).</li>
+      <li>Registrar o commit: <code>git commit -m "Descrição clara da alteração"</code>.</li>
+      <li>Enviar a branch para o GitHub: <code>git push -u origin minha-alteracao</code>.</li>
+      <li>No GitHub, clicar em <em>Compare &amp; pull request</em>, escolher a <code>main</code> como base,
+        escrever título e descrição e criar o PR.</li>
+      <li>Aguardar a revisão dos colegas e os testes automáticos; se pedirem ajustes, corrigir localmente,
+        fazer novo <code>git commit</code> e <code>git push</code> na mesma branch (o PR é atualizado sozinho).</li>
+      <li>Com o PR aprovado e sem conflitos, clicar em <em>Merge pull request</em> (ou o responsável faz o merge).</li>
+      <li>Depois do merge, voltar para a main e atualizar: <code>git checkout main</code>, <code>git pull origin main</code>,
+        e apagar a branch: <code>git branch -d minha-alteracao</code>.</li>
+    </ol>
   </div>
   <!-- FIM DA RESPOSTA 1 -->
 
@@ -63,7 +90,45 @@
 
   <!-- INÍCIO DA RESPOSTA 2 -->
   <div class="resposta">
-    <p>Escreva seu código HTML aqui, substituindo este texto.</p>
+    <h1>José Carlos dos Santos Marques</h1>
+
+    <p>
+      Sou estudante da UNIESP, interessado em tecnologia, programação e automação.
+      Gosto de aprender ferramentas novas e de aplicar o que estudo em projetos práticos.
+    </p>
+
+    <ul>
+      <li>Programação</li>
+      <li>Tecnologia e inovação</li>
+      <li>Leitura</li>
+    </ul>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Disciplina</th>
+          <th>Semestre</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tópicos Essenciais para Programação</td>
+          <td>2026.2</td>
+        </tr>
+        <tr>
+          <td>Algoritmos e Lógica de Programação</td>
+          <td>2026.2</td>
+        </tr>
+        <tr>
+          <td>Fundamentos de Sistemas de Informação</td>
+          <td>2026.2</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      <a href="https://github.com/josesm83" target="_blank" rel="noopener noreferrer">Meu perfil no GitHub</a>
+    </p>
   </div>
   <!-- FIM DA RESPOSTA 2 -->
 
