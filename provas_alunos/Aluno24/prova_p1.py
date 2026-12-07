@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "_Andre Vinicius Madruga de Lucena_________________________"       # preencha com seu nome completo
+MATRICULA = "____2026211510497______________________"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,8 +21,7 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
-"""
+o laço for e usado quando sabemos quantas vezes repetir uma açao. já owhile e usado quando a repetiçao depende de uma condiçao.
 
 
 # ---------------------------------------------------------------------------
@@ -48,9 +47,7 @@ Escreva sua resposta aqui, substituindo este texto.
 # do código.
 # ---------------------------------------------------------------------------
 
-def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+( 'olá': 2, ' mundo': 1, 'python':) 1
 
 
 # ---------------------------------------------------------------------------
