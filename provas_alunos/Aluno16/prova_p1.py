@@ -21,7 +21,7 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+No Python, a principal diferença entre for e while está na forma como cada laço controla as repetições: o for percorre diretamente os elementos de uma sequência ou iterável (com um número de passos já definido pela coleção ou intervalo), enquanto o while repete um bloco enquanto uma condição lógica permanecer verdadeira (sem exigir que a quantidade de voltas seja conhecida de antemão).
 """
 
 
@@ -50,7 +50,31 @@ Escreva sua resposta aqui, substituindo este texto.
 
 def contar_palavras(texto):
     # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+  """Conta a frequência de cada palavra em um texto, ignorando maiúsculas,
+
+  pontuação básica (.,;!?), múltiplos espaços e retornando {} se vazio.
+  """
+  if not texto or not texto.strip():
+    return {}
+
+  pontuacoes = ".,;!?"
+  tabela_traducao = str.maketrans("", "", pontuacoes)
+
+  texto_limpo = texto.lower().translate(tabela_traducao)
+  palavras = texto_limpo.split()
+
+  contagem: dict[str, int] = {}
+  for palavra in palavras:
+    contagem[palavra] = contagem.get(palavra, 0) + 1
+
+  return contagem
+
+
+# Exemplo de teste
+if __name__ == "__main__":
+  print(contar_palavras("Olá, mundo! Olá Python."))
+  print(contar_palavras("Sol   e sol!"))
+  print(contar_palavras("   "))
 
 
 # ---------------------------------------------------------------------------
